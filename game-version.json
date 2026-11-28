@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "demo": {
-  "version": "0.1.116-fd09c7c",
+  "version": "0.1.117-b683b34",
   "url": "https://brolesatelier.itch.io/overnight-millionaire"
  },
  "full": {
-  "version": "0.1.116-fd09c7c",
+  "version": "0.1.117-b683b34",
   "url": "https://brolesatelier.itch.io/overnight-millionaire-dev"
  },
- "published_at": "2026-11-28T17:53:55Z"
+ "published_at": "2026-11-28T18:26:39Z"
 }
